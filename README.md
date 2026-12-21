@@ -22,11 +22,7 @@ codex plugin add tamagui@ai-skill-tamagui
 ### Claude Code
 
 ```bash
-# Add marketplace (uses repo slug)
-/plugin marketplace add guillempuche/ai-skill-tamagui
-
-# Install plugin (plugin name is topic-only)
-/plugin install tamagui@guillempuche-ai-skill-tamagui
+/plugin install tamagui --marketplace guillempuche/ai-skill-tamagui
 ```
 
 ### Gemini CLI
