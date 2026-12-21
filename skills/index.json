@@ -1,0 +1,14 @@
+{
+  "skills": [
+    {
+      "name": "tamagui",
+      "version": "ad042e794f01",
+      "files": [
+        "SKILL.md",
+        "references/compiler.md",
+        "references/components.md",
+        "references/core.md"
+      ]
+    }
+  ]
+}
